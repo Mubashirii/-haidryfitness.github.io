@@ -1,0 +1,715 @@
+body {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    background-color: black;
+    overflow-x: hidden;
+}
+
+/* ================= NAVBAR ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 94px;
+    position: relative;
+    z-index: 5;
+}
+
+.left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.mid {
+    display: flex;
+    align-items: center;
+}
+
+.right {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+img {
+    width: 25px;
+    height: 25px;
+}
+
+.logo {
+    font-size: 18px;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    padding: 0;
+}
+
+.navbar li {
+    list-style: none;
+    font-size: 14px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    color: grey;
+}
+
+/* ================= BUTTONS ================= */
+.btn,
+.btn1,
+.but {
+    font-size: 12px;
+    color: white;
+    background-color: black;
+    padding: 6px 14px;
+    border: 1px solid white;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover,
+.btn1:hover,
+.but:hover {
+    background-color: grey;
+}
+
+/* ================= MAIN CONTAINER ================= */
+.container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 47px 20px;
+    flex-wrap: wrap;
+}
+
+.container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+    z-index: -1;
+    background: url(backg.jpeg) center 10% / cover no-repeat;
+}
+
+/* ================= FORM ================= */
+.subcont {
+    width: 100%;
+    margin: 2px 13px;
+    padding: 0px 123px
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+}
+
+label {
+    padding: 9px 14px;
+    font-size: 18px;
+}
+
+input {
+    padding: 0px 27px;
+    font-size: 12px;
+    margin-bottom: 9px;
+    margin-top: 9px;
+}
+
+.para {
+    width: 250px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* ================= EQUIPMENT SECTION ================= */
+.machine {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    padding: 0px 93px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.machine::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.5;
+    z-index: -1;
+    background: url("equip bg.jpg") center center/cover no-repeat;
+}
+
+.equi {
+    text-align: center;
+    padding: 10px;
+}
+
+.equi img {
+    width: 90px;
+    height: 90px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 10px auto;
+    transition: all 1s ease-in-out 0ms;
+}
+
+.equi img:hover {
+    width: 200px;
+    height: 200px;
+}
+
+h3 {
+    font-size: 18px;
+}
+
+.bro {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ================= TRAINER SECTION ================= */
+.trainer {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    padding: 80px 40px;
+    flex-wrap: wrap;
+}
+
+.trainer::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(bggg3.jpg) center center/cover no-repeat;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.male,
+.female {
+    width: 350px;
+    font-size: 14px;
+}
+
+.sir {
+    width: 120px;
+    height: 120px;
+    transition: all 1s ease-in-out 0ms;
+}
+
+.sir:hover {
+    width: 200px;
+    height: 200px;
+}
+
+.desc {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ================= PRODUCT SECTION ================= */
+.product {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 20px;
+}
+
+.product::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(bggg4.jpg) center center/cover no-repeat;
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.prod {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.p {
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 25px 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+}
+
+.nurt {
+    width: 120px;
+    height: 120px;
+    transition: all 1s ease-in-out 0ms;
+}
+
+.nurt:hover {
+    width: 200px;
+    height: 200px;
+}
+
+.prodhead {
+    font-size: 18px;
+}
+
+.prodpara {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ================= MODAL STYLES ================= */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10001;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #1a1a1a;
+    margin: auto;
+    padding: 30px;
+    border: 2px solid white;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+    color: white;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.close-modal {
+    color: white;
+    float: right;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 10px;
+}
+
+.close-modal:hover {
+    color: grey;
+}
+
+.modal-content input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    background: #333;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.modal-content button {
+    margin: 10px 5px;
+}
+
+#calcResult {
+    margin-top: 20px;
+    padding: 10px;
+    background: #333;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+/* ================= RESPONSIVE STYLES ================= */
+@media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .machine {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .prod {
+        flex-direction: column;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    header {
+        padding: 6px 40px;
+    }
+    
+    .subcont {
+        padding: 0px 60px;
+    }
+    
+    .machine {
+        padding: 0px 40px;
+    }
+    
+    .male, .female {
+        width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 15px 20px;
+        width: 100%;
+    }
+    
+    .left, .mid, .right {
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .navbar ul {
+        gap: 12px;
+    }
+    
+    .navbar li {
+        font-size: 12px;
+    }
+    
+    .btn, .btn1, .but {
+        padding: 4px 10px;
+        font-size: 10px;
+    }
+    
+    .container {
+        gap: 40px;
+        padding: 30px 15px;
+    }
+    
+    .subcont {
+        padding: 0px 20px;
+        margin: 2px 0;
+    }
+    
+    .form, .para {
+        width: 100%;
+        max-width: 194px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    
+    .machine {
+        padding: 20px;
+        gap: 20px;
+    }
+    
+    .equi img {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .equi img:hover {
+        width: 120px;
+        height: 120px;
+    }
+    
+    h3 {
+        font-size: 16px;
+    }
+    
+    .bro {
+        font-size: 12px;
+    }
+    
+    .trainer {
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .male, .female {
+        width: 90%;
+        max-width: 320px;
+        text-align: center;
+    }
+    
+    .sir {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .sir:hover {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .desc {
+        font-size: 13px;
+    }
+    
+    .product {
+        padding: 40px 15px;
+    }
+    
+    .prod {
+        gap: 25px;
+    }
+    
+    .p {
+        width: 90%;
+        max-width: 280px;
+        padding: 20px 15px;
+    }
+    
+    .nurt {
+        width: 90px;
+        height: 90px;
+    }
+    
+    .nurt:hover {
+        width: 140px;
+        height: 140px;
+    }
+    
+    .prodhead {
+        font-size: 16px;
+    }
+    
+    .prodpara {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 10px 15px;
+    }
+    
+    .logo {
+        font-size: 14px;
+    }
+    
+    img:not(.equi img):not(.sir):not(.nurt) {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .navbar ul {
+        gap: 8px;
+    }
+    
+    .navbar li {
+        font-size: 10px;
+    }
+    
+    .btn, .btn1, .but {
+        padding: 3px 8px;
+        font-size: 9px;
+    }
+    
+    .container {
+        gap: 25px;
+        padding: 20px 10px;
+    }
+    
+    .subcont {
+        padding: 0px 10px;
+    }
+    
+    label {
+        padding: 6px 10px;
+        font-size: 11px;
+    }
+    
+    input {
+        padding: 2px 15px;
+        font-size: 10px;
+    }
+    
+    .para {
+        font-size: 11px;
+    }
+    
+    .machine {
+        padding: 10px;
+        gap: 15px;
+    }
+    
+    .equi img {
+        width: 55px;
+        height: 55px;
+    }
+    
+    .equi img:hover {
+        width: 90px;
+        height: 90px;
+    }
+    
+    h3 {
+        font-size: 14px;
+    }
+    
+    .bro {
+        font-size: 11px;
+    }
+    
+    .trainer {
+        padding: 30px 15px;
+    }
+    
+    .male, .female {
+        width: 95%;
+    }
+    
+    .sir {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .sir:hover {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .desc {
+        font-size: 12px;
+    }
+    
+    .nurt {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .nurt:hover {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .p {
+        padding: 15px 12px;
+    }
+}
+
+@media (max-width: 320px) {
+    .navbar ul {
+        gap: 5px;
+    }
+    
+    .navbar li {
+        font-size: 9px;
+    }
+    
+    .btn, .btn1, .but {
+        padding: 2px 6px;
+        font-size: 8px;
+    }
+    
+    .equi img {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .sir {
+        width: 70px;
+        height: 70px;
+    }
+    
+    .nurt {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container::before {
+        background-position: center center;
+    }
+    
+    .machine::before {
+        background-position: center center;
+    }
+    
+    .trainer::before {
+        background-position: center center;
+    }
+    
+    .product::before {
+        background-position: center center;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar ul li a,
+    .btn,
+    .btn1,
+    .but {
+        display: inline-block;
+        min-height: 44px;
+        line-height: 44px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+    
+    .btn,
+    .btn1,
+    .but {
+        line-height: normal;
+        min-height: auto;
+        padding: 6px 12px;
+    }
+}
+
+@media (max-width: 1024px) {
+    body {
+        overflow-x: hidden;
+    }
+    
+    .machine,
+    .trainer,
+    .product,
+    .container {
+        overflow-x: hidden;
+    }
+}
